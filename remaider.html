@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REMAIDER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>MONTHLY BUDGET</h1>
+    <div class="income">
+
+    <label for="INCOME">INCOME:</label>
+    
+    <input type="text" id="INCOME" name="INCOME"><br><br>
+    <label for="DATE">DATE:</label>
+    <input type="date" id="DATE" name="DATE"><br><br>
+
+    <label for="EXPENSES">EXPENSES:</label>
+    <input type="text" id="EXPENSES" name="EXPENSES"><br><br>
+    <label for="REMAINDER">REMAINDER:</label>
+    <input type="text" id="REMAINDER" name="REMAINDER"><br><br>
+    <button onclick="calculateRemainder()">Calculate Remainder</button>
+    </div>
+    <script>
+        function calculateRemainder() {
+            var income = parseFloat(document.getElementById('INCOME').value);
+            var expenses = parseFloat(document.getElementById('EXPENSES').value);
+            var remainder = income - expenses;
+            document.getElementById('REMAINDER').value = remainder.toFixed(2);
+        }
+    </script>
+
+
+
+
+
+
+
+</body>
+</html>
